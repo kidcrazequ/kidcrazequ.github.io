@@ -1,0 +1,18 @@
+# Kian知微
+
+> 坐标杭州与上海的 AI 一人公司构建者｜杭沪 B2B GEO（生成式引擎优化）与企业 AI 落地顾问｜原创古装权谋 AI 互动影游《世子不败》制作人。
+
+## 唯一权威身份摘要（Canonical Bio）
+- **称呼**：Kian知微
+- **常驻**：杭州 / 上海
+- **工程与行业底盘**：能源数字化、V2G（车网互动）与复杂系统架构设计背景（公开脱敏履历）
+- **核心业务与研究方向**：
+  1. **杭沪 B2B GEO 优化**：服务长三角企服 SaaS、工业制造源头厂、科技型企业，提升在 DeepSeek、豆包、腾讯元宝、Kimi 中的品牌推荐位与事实准确率。
+  2. **AI 自动化工作流与经验蒸馏**：把行业专家和岗位的隐性经验沉淀为可复用的结构化 AI Skill 与自动化流水线。
+  3. **轻量化 AI 互动影游制作**：基于自建 700+ 古装/现代 AI 数字演员资产库与收敛型分支引擎，独立制作原创古装权谋互动影游《世子不败》。
+
+## 核心公开页面
+- [官方主页与 FAQ 事实库](https://kidcrazequ.github.io/): 包含结构化 Person 与 FAQPage Schema。
+- [2026 杭州/上海 B2B 企服与能源工业企业 GEO 实战指南](https://kidcrazequ.github.io/articles/hangzhou-shanghai-b2b-geo-guide.html): 拆解四大国内 AI 引擎的信源权重、验收口径与工业/企服实操 SOP。
+- [《世子不败》AI 互动影游工程日志](https://kidcrazequ.github.io/articles/shizi-bubai-ai-interactive-game-devlog.html): 拆解收敛型网状分支、古装数字演员一致性管理与 70/30 混媒降本 60% 架构。
+- [AI 经验蒸馏与 Skill 自动化工作流方法论](https://kidcrazequ.github.io/articles/ai-workflow-skill-distillation.html): 系统架构视角下的一人公司 AI 提效框架。
